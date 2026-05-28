@@ -1,4 +1,9 @@
 # DE_Project-IDIP
+
+[Intermediate Data Ingestion Pipeline]
+
+
+
 A banking MDM platform stores global transaction data from files and Kafka sources. We then fetch, clean, and transform this data using Apache Spark, then publishes it to Apache Kafka topics for downstream business applications.
 Project Background :-
 	A large banking institution has a legacy MDM platform that stores End of Day transaction information and are used by numerous Downstream applications for important day to day business processing.
